@@ -102,7 +102,7 @@ User Story:
 2. Conduct a thorough review of the database configuration and codebase.
 3. Implement measures to segregate test data from production data effectively.
 
-## 24/03/25 Iteration
+## 24/03/25 Iterations
 User Story:
 
 1. As a frontend developer (Yuchen), I will work on the Challenge page, adding new features: the start page for a challenge, daily refresh for challenge attempts, adding more bosses and add boss selection, and unlocking bosses based on user-level.
