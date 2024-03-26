@@ -52,10 +52,60 @@ User Story:
 2. As a team, we want to establish a unified GitHub commit template to improve consistency and clarity in our commit messages.
 3. As a team, we need to identify any remaining issues and assign tasks accordingly.
 > Frontend:
-* As a frontend developer (Yuchen), I want to ensure that the health value does not go below zero, so I will implement a feature to display a warning when it reaches or falls below zero. I will ensure that users are redirected to the task page after logging in.
+* As a front-end developer (Yuchen), I want to ensure that the health value does not go below zero, so I will implement a feature to display a warning when it reaches or falls below zero. I will ensure that users are redirected to the task page after logging in.
 * As a frontend developer (Zhiliu), I need to address the issue where task IDs are generated using the current timestamp, causing tasks to disappear when other page attributes trigger a layout refresh. I will hide the positive and negative buttons for non-habit tasks. Also, I will address the interaction between non-habit tasks and experiences.
 * As a frontend developer (Yue), I need to fix the issue where adding a task does not refresh the task area, which involves unifying the logic between the taskDialog and taskAreaDialog components.
 > Backend:
 * As a backend developer (Yu, Jie), I will supplement the test cases to improve test coverage and ensure the robustness of the backend.
 > Demo:
 * As presenters, we will assign specific tasks for preparing and presenting the PowerPoint slides.
+
+## 24/03/04 Midterm Feedback Analysis & Project Iterations
+Agenda:
+
+1. Review and integrate feedback from the midterm project evaluation.
+2. Plan for upcoming tasks and improvements based on feedback.
+
+Discussion Points:
+
+> Process Improvements:
+* Continuous adherence to weekly meetings, use of Github and minute meetings, and task management with Trello is recommended.
+> Results Improvements:
+* The tech stack involving React, Node.js, Express, and MongoDB was effective.
+* Need for integration of the frontend with the backend to ensure seamless functionality.
+* Implementation of unit tests using Jest and the use of CI/CD with GitHub Actions was successful.
+* Requirement to increase test coverage.
+> Communication Improvements:
+* The audio volume in the video was too low and needs adjustment.
+
+To-dos for the Next Phase:
+
+1. Plan and prepare for a live demo for the final review.
+2. Enhance automated unit, integration, and UI test suite to improve test coverage.
+3. Develop a strategy for presenting a more comprehensive code coverage report.
+4. Address audio volume issues for future video recordings.
+
+User Story:
+
+1. As a team member, I want to review the requirements, identify any bugs to ensure the quality of the software and work on new functionality.
+2. As a team, we need to identify any remaining issues and assign tasks accordingly.
+> Frontend:
+* As a frontend developer (Yuchen), I will coordinate with backend team members (Jie) to ensure smooth integration; improve the health value features, and work on new components “Shop“ and “Challenge“.
+* As a frontend developer (Zhiliu), I will finalize UI elements for taskArea (habits, dailies, to-dos, rewards) and coordinate with backend team members (Yu) to ensure a smooth integration for the TaskArea Habit component.
+* As a frontend developer and QA tester (Yue), I need to coordinate with backend team members to ensure a smooth integration for the TaskButton component and work on the new component “Milestone“.
+> Backend:
+* As a backend developer (Yu, Jie), I will support the integration between frontend and backend, and address any issues of API during the integration process. I will also supplement the test cases to improve test coverage and ensure the robustness of the backend.
+
+
+## 24/03/17 Technical Issues Discussion about Integration of the Frontend with the Backend
+1. Modify the API responses to address the current data routing issues.
+2. Conduct a thorough review of the database configuration and codebase.
+3. Implement measures to segregate test data from production data effectively.
+
+## 24/03/25 Iteration
+User Story:
+
+1. As a frontend developer (Yuchen), I will work on the Challenge page, adding new features: the start page for a challenge, daily refresh for challenge attempts, adding more bosses and add boss selection, and unlocking bosses based on user-level.
+2. As a frontend developer (Yue), I will work on the improvement of the Milestone frontend based on our meeting results, and work on frontend-backend integration for Milestone.
+3. As a frontend developer (Zhiliu), I will work on improving the task area frontend, including adding button counts for habit and adding click limits for daily and to-do tasks. Also, I will work on the frontend-backend integration for TaskArea and Shop components.
+4. As backend developers (Yu & Jie), we will collaborate to develop the backend functionality and support the integration with the frontend, ensuring seamless communication between the frontend and backend systems.
